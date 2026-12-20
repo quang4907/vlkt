@@ -1,0 +1,131 @@
+BÀI TẬP TRẮC NGHIỆM CHƯƠNG 3
+ 
+Câu 1
+Hai vật tích điện +16C và –5C trao đổi điện tích với nhau. Điện tích
+lúc sau của hai vật đó không thể có giá trị nào sau đây? 
+ 
+ 
+ 
+A
++5C, +6C
+C
+–3C, +14C
+ 
+ 
+B
++4C, + 4C
+D
+–9C, +20C
+ 
+ 
+Câu 2
+Điện tích Q = - 5.10
+ C đặt trong không khí. Độ lớn của vector
+ – 8
+cường độ điện trường do điện tích Q gây ra tại điểm M cách nó
+30cm có giá trị nào sau đây?
+ 
+ 
+ 
+A
+15 kV/m
+C
+15 V/m
+ 
+ 
+B
+5 kV/m
+D
+5 V/m
+ 
+Hai quả cầu nhỏ giống hệt nhau, tích điện cùng dấu, đặt tại A và B.
+Câu 3
+Mỗi quả cầu gây ra tại trung điểm M cuả AB một điện trường có
+cường độ 
+Nếu cho 2 quả cầu tiếp
+là E1 = 300V/m và E2 = 200V/m. 
+xúc nhau rồi đưa về vị trí cũ thì cường độ điện trường tại M là:
+ 
+ 
+ 
+A
+500 V/m
+C
+100V/m
+ 
+ 
+B
+250V/m
+D
+0 V/m
+ 
+Phát biểu nào sau đây là SAI? 
+Câu 4
+ 
+A
+Vector cường độ điện trường là đại lượng đặc trưng cho điện trường
+về phương diện tác dụng lực.
+ 
+B
+Trong môi trường điện môi đẳng hướng, cường độ điện trường giảm
+ lần so với trong chân không.
+ 
+C
+Đơn vị đo cường độ điện trường là vôn trên mét (V/m).
+D
+Điện trường tĩnh là điện trường có cường độ E không đổi tại mọi
+điểm.
+ 
+Câu 5
+Hai điện tích điểm Q
+ lần lượt gây ra tại M các vector  cường độ
+1, Q2
+ 
+điện trường E
+→
+1 
+ 
+ và E
+→
+2. Phát biểu nào sau đây là đúng, khi nói về
+vector cường độ điện trường tổng hợp tại M?
+A
+E
+→ = E
+→
+1 + E
+→
+2 nếu Q , Q cùng dấu.
+1
+2
+B
+E
+→ = E
+→
+1 - E
+→
+2 nếu Q , Q trái dấu.
+1
+2
+C
+Luôn tính bởi công thức: E
+→ = E
+→
+1 + E
+→
+2
+ 
+D
+E = E + E
+1
+2
+ 
+Mặt phẳng (P) rộng vô hạn, tích điện đều với mật độ điện mặt .
+Câu 6
+
+Cường độ điện trường do mặt phẳng này gây ra tại điểm M trong
+khoảng a được tính bởi biểu thức nào sau
+không khí, cách (P) một 
+đây?
+18 
+ 

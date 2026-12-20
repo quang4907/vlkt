@@ -1,0 +1,134 @@
+ 
+ 
+A
+3.10 – 6 (Vm)
+C
+0 (Vm)
+ 
+ 
+ 
+B
+3,4.10 5 (Vm)
+D
+9.10 (Vm)
+ 5
+ 
+Câu 23
+Hai điện tích Q = 8 C và Q = -5 C đặt trong không khí và nằm
+1
+
+2
+
+trong mặt kín (S). Thông lượng điện trường ΦE do hai điện tích trên
+gởi qua mặt (S) có giá trị nào sau đây? 
+ 
+ 
+ 
+A
+3.10 – 6 (Vm)
+C
+0 (Vm)
+ 
+ 
+B
+3,4.10 5 (Vm)
+D
+9.10 (Vm)
+ 5
+ 
+Câu 24
+Đường sức của điện trường là đường 
+A
+vuông góc với vector cường độ điện trường E
+→ tại điểm đó.
+B
+mà tiếp tuyến với nó tại mỗi điểm trùng với phương của vector cường
+độ điện trường E
+→ tại điểm đó.
+ 
+C
+mà pháp tuyến với nó tại mỗi điểm trùng với phương của vector
+cường độ điện trường E
+→tại điểm đó.
+ 
+D
+do các hạt nam châm sắt từ vẽ nên.
+ 
+Câu 25
+Nếu điện thông gởi qua mặt kín (S) mà bằng 0 thì 
+ 
+A
+bên trong (S) không có điện tích.
+B
+tổng điện tích bên trong (S) bằng 0.
+ 
+C
+đường sức điện trường đi vào (S) nhưng không đi ra khỏi nó.
+ 
+D
+bên trong (S) không có điện trường.
+ 
+Câu 26
+Tích điện Q < 0 cho một quả tạ hình cầu bằng thép. Phát biểu nào
+sau đây là SAI? 
+ 
+A
+Điện tích không phân bố trong lòng quả tạ.
+ 
+B
+Ở trong lòng quả tạ, cường độ điện trường triệt tiêu.
+ 
+C
+Điện tích phân bố đều trên bề mặt quả tạ.
+D
+Điện thế tại tâm O lớn hơn ở bề mặt quả tạ.
+ 
+Câu 27
+Cho ba điện tích điểm q = q = q = q = 6µC đặt tại ba đỉnh của tam
+1
+2
+3
+giác đều ABC, cạnh a = 10cm (trong chân không). Tính lực tác dụng
+lên điện tích q . (k = 9.10 Nm
+1
+9
+2/C )
+2
+A
+ 
+F=2kq
+2
+ 
+a
+2 =64,8N
+C
+ 
+F=k q
+2 √3
+ 
+2a
+2 =28,1N
+B
+ 
+F=k q
+2 √3
+ 
+a
+2
+=56,1N
+D
+ 
+F=k q
+2
+ 
+a
+2 =32,4 N
+Câu 28
+Hai điện tích điểm Q = 8 C, Q = - 6 C đặt tại hai điểm A, B cách
+1
+
+2
+
+nhau 10cm trong không khí. Tính độ lớn của vector cường độ điện
+22 
+ 

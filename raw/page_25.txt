@@ -1,0 +1,97 @@
+ 
+Câu 38
+Điện trường giữa hai bản tụ của một tụ điện phẳng là E. Nếu kéo cho
+khoảng cách giữa hai bản tụ tăng lên gấp đôi thì cường độ điện
+trường trong bản tụ sau khi kéo so với trước: 
+ 
+ 
+ 
+A
+Tăng 2 lần
+C
+Tăng 4 lần
+ 
+ 
+B
+Giảm 2 lần
+Không thay đổi
+D
+ 
+Câu 39
+Điện tích q di chuyển trong điện trường của điện tích Q, từ điểm M
+đến điểm N, cách Q những khoảng r , r trong không khí. Biểu thức
+M
+N
+nào sau đây tính công của lực điện trường? (k = 9.10 Nm
+9
+2/C )
+2
+A
+A=q(
+kQ
+rM
+−kQ
+rN )
+C
+A=q(
+kQ
+rN
+−kQ
+rM )
+B
+A=¿q∨(
+kQ
+r M
+−kQ
+r N )
+D
+A=k∨Qq∨(
+1
+r M
+−1
+r N )
+ 
+Câu 40
+Phát biểu nào sau đây là SAI?
+ 
+A
+Hai điện tích cùng dấu thì đẩy nhau, trái dấu thì hút nhau.
+ 
+B
+Điện tích của một hệ cô lập luôn không đổi.
+ 
+C
+Điện tích của electron là điện tích nguyên tố.
+D
+Lực tương tác giữa các điện tích điểm tỉ lệ nghịch với khoảng cách
+giữa chúng.
+ 
+ 
+Câu 41
+Hai điện tích điểm cùng dấu q và q (q = 4q ) đặt tại A và B cách
+1 
+2
+1 
+2
+nhau một khoảng 3a trong không khí. Đặt điện tích điểm Q trên
+đoạn AB, cách B một khoảng a. Lực tổng hợp do q và q tác dụng
+1
+2
+lên Q có đặc điểm gì? 
+ 
+ 
+A
+Luôn hướng về A.
+Luôn bằng khôn
+C
+g.
+ 
+ 
+ 
+B
+Luôn hướng về B.
+D
+Hướng về A nếu Q trái dấu với
+q1.  
+25 
+ 

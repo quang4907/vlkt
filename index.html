@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Cấp Tốc Vật Lý Kỹ Thuật (24h)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">⚡ VLKT 24h</span>
+      <span id="statsBadge" class="badge">Đang tải...</span>
+    </div>
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="practice">Luyện tập</button>
+      <button class="tab-btn" data-tab="exam">Thi thử</button>
+      <button class="tab-btn" data-tab="flashcards">Flashcards</button>
+      <button class="tab-btn" data-tab="stats">Tiến độ</button>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" class="icon-btn" title="Đổi giao diện Sáng/Tối">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB: PRACTICE -->
+    <section id="tab-practice" class="tab-panel active">
+      <div class="control-bar card">
+        <div class="control-row">
+          <div class="assist-group" role="group" aria-label="Mức trợ giúp">
+            <span class="lbl">Trợ giúp:</span>
+            <button class="pill active" data-assist="scaffold">🛟 Học có phao</button>
+            <button class="pill" data-assist="step">🪜 Gợi ý từng nấc</button>
+            <button class="pill" data-assist="exam">🎯 Phòng thi</button>
+          </div>
+          <div class="filter-group">
+            <select id="chapterFilter">
+              <option value="all">Tất cả chương</option>
+            </select>
+            <select id="quickFilter">
+              <option value="all">Tất cả câu</option>
+              <option value="rep">Chỉ câu đại diện</option>
+              <option value="retry">Cần tự làm lại (không phao)</option>
+              <option value="wrong">Kho câu sai</option>
+              <option value="starred">Gắn sao ⭐</option>
+              <option value="warning">Câu PDF lỗi / cần kiểm tra</option>
+            </select>
+          </div>
+        </div>
+        <div class="control-row secondary">
+          <label class="chk"><input type="checkbox" id="groupPatternChk" checked /> Xếp theo dạng bài</label>
+          <label class="chk"><input type="checkbox" id="shuffleQChk" /> Xáo trộn câu hỏi</label>
+          <label class="chk"><input type="checkbox" id="shuffleOptChk" /> Xáo trộn A/B/C/D</label>
+          <span class="shortcut-hint">Phím tắt: <code>1-4</code>/<code>A-D</code> chọn · <code>Enter</code> câu sau · <code>S</code> gắn sao</span>
+        </div>
+      </div>
+
+      <div id="practiceArea">
+        <div id="emptyPractice" class="card hidden">Không có câu hỏi nào khớp bộ lọc hiện tại.</div>
+        <div id="questionCard" class="card q-card">
+          <div class="q-meta">
+            <span id="qCounter" class="q-counter">Câu 1/1</span>
+            <span id="qChapter" class="tag"></span>
+            <span id="qTopic" class="tag tag-topic"></span>
+            <span id="qDiff" class="tag"></span>
+            <span id="qRepBadge" class="tag tag-rep hidden">★ Câu đại diện</span>
+            <span id="qWarnBadge" class="tag tag-warn hidden">⚠ PDF cần kiểm tra</span>
+            <button id="starBtn" class="star-btn" title="Gắn sao (S)">☆</button>
+          </div>
+
+          <div id="qText" class="q-text"></div>
+          <div id="qImageWrap" class="q-img-wrap hidden">
+            <img id="qImage" src="" alt="Hình minh họa câu hỏi" title="Bấm để phóng to" />
+          </div>
+
+          <!-- Assist boxes -->
+          <div id="stepControls" class="step-controls hidden">
+            <button id="toggleIdeaBtn" class="btn-outline">💡 Mở ý tưởng</button>
+            <button id="toggleFormulaBtn" class="btn-outline">📐 Mở công thức</button>
+          </div>
+
+          <div id="ideaBox" class="assist-box idea-box hidden">
+            <div class="assist-title">💡 Ý tưởng giải</div>
+            <div id="ideaContent"></div>
+          </div>
+
+          <div id="formulaBox" class="assist-box formula-box hidden">
+            <div class="assist-title">📐 Công thức & Ký hiệu SI</div>
+            <div id="formulaContent" class="formula-math"></div>
+            <div id="formulaVarsContent" class="formula-vars"></div>
+          </div>
+
+          <div id="optionsList" class="options-list"></div>
+
+          <!-- Feedback after answering -->
+          <div id="feedbackBox" class="feedback-box hidden">
+            <div id="feedbackHeader" class="feedback-header"></div>
+            <div id="pdfWarningBox" class="warn-box hidden"></div>
+            <div class="fb-block"><strong>⚡ Mẹo giải nhanh (580VN / Thứ nguyên):</strong> <span id="fbTip"></span></div>
+            <div class="fb-block"><strong>📝 Lời giải rút gọn:</strong> <div id="fbSolution"></div></div>
+            <div class="fb-block"><strong>🪤 Phân tích bẫy từng đáp án:</strong> <ul id="fbTraps"></ul></div>
+          </div>
+
+          <div class="q-nav">
+            <button id="prevBtn" class="btn-secondary">← Trước</button>
+            <div class="q-jump">
+              <input id="jumpInput" type="number" min="1" placeholder="#" />
+              <button id="jumpBtn" class="btn-secondary">Đi</button>
+            </div>
+            <button id="nextBtn" class="btn-primary">Câu sau (Enter) →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: EXAM -->
+    <section id="tab-exam" class="tab-panel">
+      <div id="examSetup" class="card">
+        <h2>🎯 Phòng Thi Thử Bấm Giờ</h2>
+        <p class="muted">Rút câu hỏi cân đối giữa các chương đã nạp, ẩn toàn bộ gợi ý/công thức. Nộp bài mới chấm điểm.</p>
+        <div class="exam-form">
+          <label>Số câu: <input id="examCount" type="number" value="40" min="5" max="207" /></label>
+          <label>Thời gian (phút): <input id="examMinutes" type="number" value="60" min="5" max="180" /></label>
+          <button id="startExamBtn" class="btn-primary">Bắt đầu thi</button>
+        </div>
+      </div>
+
+      <div id="examRunner" class="hidden">
+        <div class="card exam-topbar">
+          <span id="examProgress">Đã làm: 0/40</span>
+          <span id="examTimer" class="timer">60:00</span>
+          <button id="submitExamBtn" class="btn-primary">Nộp bài</button>
+        </div>
+        <div id="examQuestionsList"></div>
+      </div>
+
+      <div id="examResult" class="card hidden"></div>
+    </section>
+
+    <!-- TAB: FLASHCARDS -->
+    <section id="tab-flashcards" class="tab-panel">
+      <div class="card control-row">
+        <select id="fcChapterFilter">
+          <option value="all">Tất cả chương</option>
+        </select>
+        <select id="fcStatusFilter">
+          <option value="all">Tất cả thẻ</option>
+          <option value="review">Cần ôn lại</option>
+          <option value="known">Đã thuộc</option>
+        </select>
+        <span class="shortcut-hint">Phím tắt: <code>Space</code>/<code>F</code> lật thẻ</span>
+      </div>
+      <div id="fcEmpty" class="card hidden">Chưa có flashcard cho bộ lọc này.</div>
+      <div id="fcStage" class="fc-stage">
+        <div id="fcCard" class="fc-card">
+          <div class="fc-front">
+            <span id="fcChapterTag" class="tag"></span>
+            <h3 id="fcFrontTitle"></h3>
+            <p class="muted">Bấm vào thẻ hoặc nhấn Space / F để lật xem công thức</p>
+          </div>
+          <div class="fc-back hidden">
+            <div class="fc-sec"><strong>Công thức:</strong> <div id="fcFormula" class="formula-math"></div></div>
+            <div class="fc-sec"><strong>Đơn vị SI & Quy ước dấu:</strong> <div id="fcUnits"></div></div>
+            <div class="fc-sec"><strong>Dễ nhầm:</strong> <div id="fcConfuse"></div></div>
+            <div class="fc-sec"><strong>Mẹo nhớ:</strong> <div id="fcTip"></div></div>
+          </div>
+        </div>
+        <div class="fc-controls">
+          <button id="fcPrevBtn" class="btn-secondary">← Thẻ trước</button>
+          <button id="fcReviewBtn" class="btn-warn">🔁 Ôn lại</button>
+          <button id="fcKnownBtn" class="btn-ok">✅ Đã thuộc</button>
+          <button id="fcNextBtn" class="btn-primary">Thẻ sau →</button>
+        </div>
+        <div id="fcCounter" class="muted center"></div>
+      </div>
+    </section>
+
+    <!-- TAB: STATS -->
+    <section id="tab-stats" class="tab-panel">
+      <div class="card">
+        <div class="stats-header">
+          <h2>📊 Tiến Độ Ôn Thi 24h (Trung thực)</h2>
+          <button id="resetProgressBtn" class="btn-danger">Xóa toàn bộ tiến độ</button>
+        </div>
+        <p class="muted">Câu trả lời đúng khi mở "Học có phao" hoặc bấm gợi ý được ghi nhận là <strong>Đúng (có trợ giúp)</strong> và tự động đưa vào danh sách <em>Cần tự làm lại (không phao)</em>.</p>
+        <div id="statsSummary" class="stats-grid"></div>
+        <h3>Chi tiết theo chương</h3>
+        <div class="table-wrap">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th>Chương</th>
+                <th>Tổng câu</th>
+                <th>Tự làm đúng</th>
+                <th>Đúng (có trợ giúp)</th>
+                <th>Sai</th>
+                <th>Tỉ lệ tự làm</th>
+              </tr>
+            </thead>
+            <tbody id="statsChapterBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox -->
+  <div id="imgModal" class="modal hidden">
+    <span id="imgModalClose" class="modal-close">&times;</span>
+    <img id="imgModalSrc" src="" alt="Phóng to" />
+  </div>
+
+  <!-- Data scripts -->
+  <script src="data/ch05.js"></script>
+  <script src="data/ch06.js"></script>
+  <script src="data/ch02.js"></script>
+  <script src="data/ch01.js"></script>
+  <script src="data/ch03.js"></script>
+  <script src="data/ch04.js"></script>
+  <script src="data/flashcards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

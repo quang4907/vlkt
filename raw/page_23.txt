@@ -1,0 +1,99 @@
+trường do hai điện tích này gây ra tại điểm M, biết MA = 8cm, MB
+= 6cm. 
+ 
+ 
+A
+18,75.10 6 V/m
+C
+5,85.10 V/m
+ 6
+ 
+ 
+ 
+B
+7,2.10 6 V/m
+D
+6,48.10 V/m
+6
+ 
+Câu 29
+Hai điện tích điểm Q = 8 C, Q = - 6 C đặt tại hai điểm A, B cách
+1
+
+2
+
+nhau 10cm trong không khí. Tính độ lớn của vector cường độ điện
+trường do hai điện tích này gây ra tại điểm M, biết MA = 10cm, MB
+= 20cm.
+ 
+ 
+A
+3,6.10 6 V/m
+ V/m
+C
+5,85.10 6
+ 
+ 
+ 
+B
+7,2.10 6 V/m
+D
+8,55.10 V/m
+6
+ 
+Câu 30
+Hai điện tích điểm Q = 8 C, Q = - 6 C đặt tại hai điểm A, B cách
+1
+
+2
+
+nhau 10cm trong không khí. Tính độ lớn của vector cường độ điện
+trường do hai điện tích này gây ra tại điểm M, biết MA = 5cm, MB
+= 5cm. 
+ 
+ 
+A
+50,4.10 6 V/m
+C
+5,85.10 V/m
+ 6
+ 
+ 
+ 
+B
+7,2.10 6 V/m
+D
+0 V/m
+ 
+Câu 31
+Một mặt cầu (S) bao kín một điện tích q. Nếu giá trị của q tăng lên 3
+lần thì điện thông gởi qua (S): 
+ 
+ 
+A
+tăng 3 lần
+C
+giảm 3 lần
+ 
+ 
+ 
+B
+không thay đổi
+D
+tăng 9 lần
+ 
+Câu 32
+Gọi W
+ là
+tro
+ờng tạ
+M, WN
+ thế năng của điện tích q 
+ng điện trư
+i M, N;
+VM, VN là điện thế tại M, N và A
+là công của lực điện trường làm
+MN 
+di chuyển điện tích q từ M đến N. Quan hệ nào sau đây là đúng? 
+23 
+ 

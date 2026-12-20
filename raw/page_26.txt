@@ -1,0 +1,95 @@
+CHƯƠNG 4: TỪ TRƯỜNG-CẢM ỨNG ĐIỆN TỪ-SÓNG ĐIỆN TỪ
+ 
+Câu 1
+Khi một electron bay vào vùng từ trường theo quỹ đạo song song với các
+đường sức từ, thì
+A
+chuyển động của electron tiếp tục không bị thay đổi.
+ 
+B
+hướng chuyển động của electron bị thay đổi
+ 
+C
+vận tốc của electron bị thay đổi.
+ 
+D
+năng lượng của electron bị thay đổi.
+ 
+Câu 2
+Khi một electron bay vào vùng từ trường theo quỹ đạo vuông góc với các
+đường sức thì:
+ 
+A
+Chuyển động của electron tiếp tục không bị thay đổi
+B
+Hướng chuyển động của electron bị thay đổi
+ 
+C
+Độ lớn vận tốc của electron bị thay đổi
+ 
+D
+Năng lượng của electron bị thay đổi
+ 
+Câu 3
+Một proton chuyển động thẳng đều trong một miền có từ trường đều và
+điện trường đều. Xét trong hệ  tọa độ Đề − các vuông góc Oxyz, nếu
+proton chuyển động theo chiều dương của trục Ox và đường sức từ
+hướng theo chiều dương của trục Oy thì đường sức điện hướng theo
+chiều
+ 
+ 
+A
+dương trục Oz
+C dương trục Ox
+ 
+B
+âm trục Oz.
+D âm trục Ox
+ 
+Câu 4
+Định luật Lenz khẳng định chiều của dòng điện cảm ứng phải    
+ 
+A
+cùng chiều với dòng điện sinh ra nó.
+ 
+B
+ngược chiều với dòng điện sinh ra nó.
+ 
+C
+sinh ra từ trường làm tăng từ thông ban đầu.
+D
+sinh ra từ trường chống lại nguyên nhân sinh ra nó.
+ 
+Câu 5
+Phát biểu nào sau đây là đúng? 
+ 
+A
+Đường sức của điện trường tĩnh là đường khép kín.
+ 
+B
+Lực từ tĩnh là lực thế. Trường lực từ tĩnh là một trường thế.
+C
+Các đường cảm ứng từ  là những đường cong khép kín.
+D
+Đường sức của điện trường xoáy xuất phát từ điện tích (+) và kết thúc ở 
+điện tích (-).
+ 
+Câu 6
+Khi nói về vectơ cảm ứng từ   do dòng điện I chạy trong vòng dây dẫn 
+tròn, bán kính R, gây ra tại điểm M trên trục vòng dây, cách tâm O một 
+khoảng h, phát biểu nào sau đây là SAI?
+ 
+A
+Phương: là trục của vòng dây.
+B
+Chiều: luôn hướng xa tâm O.
+ 
+C
+Độ lớn: 
+ 
+ 
+B= μμ0I R
+2
+2¿¿
+26 
+ 

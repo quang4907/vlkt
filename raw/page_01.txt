@@ -1,0 +1,82 @@
+ 
+ 
+BÀI TẬP MÔN VẬT LÝ KỸ THUẬT HỆ VHVL 
+CHƯƠNG 1: CƠ HỌC 
+ 
+ 
+Câu 1 
+Có thể phát biểu như thế nào sau đây về tính chất của chuyển động thẳng
+đều? 
+A
+Tọa độ chất điểm là một hàm số bậc nhất theo thời gian 
+ 
+B
+Quãng đường đi đường giảm dần theo thời gian 
+ 
+C
+ Vận tốc tăng dần theo thời gian 
+D Gia tốc luôn dương 
+Câu 2 Một vật đang chuyển động thẳng
+và có gia tốc
+Đổi chiều
+ nhanh dần đều 
+ 𝑎 > 0. 
+(+) trên quỹ đạo, gia tốc trở thành 𝑎 < 0. 
+Chuyển động của vật thay đổi ra sao?  
+A
+Trở thành chuyển động chậm dần 
+ 
+B
+Trở thành chuyển động đều 
+ 
+C
+Vẫn nhanh dần đều nhưng vận tốc tăng chậm hơn trước 
+ Không thay đổi 
+D
+Câu 3 Một vật chuyển độn
+ nhanh dần đều và có gi
+. Đổi chiều
+g thẳng
+a tốc 𝑎 > 0
+ 
+vector gia tố
+ và cũng đổi chiều (+) trên quỹ đạo. Gia tốc
+c để có 𝑎′ = −𝑎
+mới có giá tr
+ 
+. Chuyển động c
+ị đại số𝑎′ > 0
+ủa vật thay đổi ra sao? 
+ 
+A
+Ngừng lại (vật dừng lại) 
+ 
+B
+Chuyển động đều 
+C
+Chuyển động chậm dần 
+ 
+D
+Chuyển động nhanh dần 
+Câu 4 Thả rơi tự do hai vật có khối lượng khác nhau từ một độ cao xuống đất trong
+môi trường chân không. Kết luận nào sau đây là đúng? 
+A
+Hai vật chạm đất cùng lúc 
+ 
+B
+Vật có khối lượng lớn hơn chạm đất trước vật có khối lượng bé hơn C
+Vật có khối lượng lớn hơn chạm đất sau vật có khối lượng bé hơn 
+D Không xác định vật nào rơi chạm đất trước 
+Câu 5 Bánh xe bán kính R lăn đều k
+g 
+giây.
+hông trượt trên đườn
+thẳng n vòng mỗi 
+Tốc độ của bánh xe có biểu thức nào? 
+ 
+ 
+A
+nR 
+C.  2nR 
+1 
+ 

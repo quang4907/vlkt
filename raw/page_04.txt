@@ -1,0 +1,93 @@
+ 
+A
+Trọng lực 
+ 
+B
+Phản lực của đệm không khí 
+ 
+C
+ Trọng lực và lực ma sát 
+D Trọng lực và phản lực của đệm không khí 
+ 
+Câu 17 
+Một chất điểm chuyển động tròn đều trên đường tròn bán kính R. Đặt 
+là tốc độ góc, v là vận tốc dài, n là số vòng quay/giây. 
+Độ lớn của gia tốc hướng tâm có biểu thức nào trong các biểu thức cho
+sau đây? 
+ 
+ 
+A
+R.2
+C 4
+R 
+ 
+2n2
+ 
+ 
+B
+v2/R 
+D Cả 3 biểu thức A, B, C 
+Câu 18 Tron
+cuối vậ
+o được quãng đường 40 m. Vật được buông rơi
+g 2 giây 
+t rơi tự d
+ừ độ cao nào? Lấy g = 10 m/s 
+t
+2
+ 
+ 
+22,5 m C 90 m 
+A
+ 
+B
+45 m 
+D 180 m 
+ 
+Câu 19 
+Trong 2 giây cuối vật rơi tự do được quãng đường 40 m. Thời gian rơi của
+vật từ lúc bắt đầu rơi đến lúc chạm đất là bao nhiêu? Lấy g = 10 m/s . 
+2
+ 
+ 
+A
+1 s 
+ 
+C 3 s 
+ 
+ 
+B
+2 s 
+D 4 s 
+Câu 20 Hòn đá ném thẳng đứng xuống dưới từ độ c
+m so với mặt đất với vận
+ao 75 
+ 
+tốc ban đ
+m/s. Lấy g = 10 m/s , bỏ qua sức cản không khí. Thời
+ầu v0 = 10 
+2
+gian rơi của hòn đá từ lúc bắt đầu ném đến lúc chạm đất là bao nhiêu? 
+ 
+ 
+A
+1 s 
+C 5 s 
+ 
+B
+3 s 
+D 7 s 
+Câu 21 Từ độ cao 7,5 m một quả cầu được ném lên xiên góc  = 45o so với phương
+ngang với vận tốc ban đầu v0 = 10 m/s. Vị trí chạm đất của quả cầu là: 
+ 
+ 
+A
+5 m 
+C 15 m 
+ 
+ 
+B
+10 m 
+D 20 m 
+4 
+ 

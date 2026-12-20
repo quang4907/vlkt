@@ -1,0 +1,73 @@
+ 
+ 
+B
+0,27 m/s 
+D 0,47 m/s 
+2
+2
+Câu 26. Một vật có khối lượng m = 20 kg được kéo trượt trên một mặt sàn nằm 
+ngang bởi một lực  hợp với phương ngang một góc 
+ = 60 hướng lên.
+F
+
+o
+Cho biết hệ số ma sát trượt giữa vật và mặt sàn là k = 0,1. Cho g = 10
+m/s2, độ lớn lực F = 40 N. Độ lớn của phản lực của mặt sàn lên vật là bao
+nhiêu? 
+ 
+ 
+A
+170,36 N 
+C 175,36 N 
+ 
+B
+165,36 N 
+D 180, 36 N 
+Câu 27. Từ một sân thượng cao 20 m của một tòa nhà người ta ném một hòn sỏi
+theo phương ngang với vận tốc ban đầu là 4 m/s. Cho g = 10 m/s , chọn
+ 
+2
+gốc tọa độ tại nơi ném hòn sỏi. Tầm xa cực đại mà hòn sỏi đạt được là: 
+ 
+ 
+A
+5 m 
+C 7 m 
+ 
+ 
+B
+6 m 
+D 8 m 
+Câu 28. Từ một sân thượng cao 20 m của một tòa nhà người ta ném một hòn sỏi
+theo phương ngang với vận tốc ban đầu là 4 m/s. Cho g = 10 m/s , chọn
+ 
+2
+gốc tọa độ tại nơi ném hòn sỏi. Thời gian hòn sỏi chuyển động từ lúc bắt
+đầu ném cho đến khi chạm đất là: 
+ 
+A
+2 s 
+C 4 s 
+ 
+ 
+B
+3 s 
+D 5 s 
+Câu 29. Quả bóng có khối lượng m = 200 g đang bay ngang với vận tốc
+ 
+ v1 = 6 m/s 
+thì đập vuông góc vào một bức tường thẳng đứng bay ngược trở lại theo 
+phương vuông góc với tường với vận tốc v = 4 m/s. Độ biến thiên động
+2
+lượng của quả bóng là bao nhiêu? 
+ 
+ 
+A
+1 kg.m/s 
+C 3 kg.m/s 
+ 
+B
+2 kg.m/s 
+D 4 kg.m/s 
+6 
+ 

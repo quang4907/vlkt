@@ -1,0 +1,138 @@
+ 
+ 
+ 
+A
+AMN = q(VM – VN) = WM –
+WN
+ 
+C
+AMN = |q|(V – V ) = W – W
+M
+N
+M
+N
+B
+AMN=W M−W M
+q
+ 
+= V – V
+M
+N
+D
+AMN = q(VN – VM) = WN – WM
+ 
+Câu 33
+Tại A và B cách nhau 20cm ta đặt 2 điện tích điểm q = - 5.10
+ C,
+A
+ – 9
+q =5.10
+B
+ – 9C. Tính điện thông ΦEdo hệ điện tích này gởi qua mặt cầu
+tâm B, bán kính R = 10 cm.
+ 
+ 
+ 
+A
+5.10 – 9  (Vm)
+C
+4,4.10 – 20  (Vm)
+ 
+ 
+B
+565 (Vm)
+D
+0 (Vm)
+ 
+Câu 34
+Quả cầu kim loại rỗng, bán kính 10cm, tích điện
+trong
+ Q = 6C, đặt 
+không khí. Tính cường độ điện trường tại tâm O của quả cầu.
+ 
+ 
+ 
+A
+E = 5,4.10 V/m
+C
+E = 5,4.10
+6 
+9 V/m
+ 
+ 
+B
+E = 5,4.10
+E = 0
+8 V/m
+D
+ V/m
+ 
+Câu 35
+Hai điểm A, B cùng nằm trên một đường sức điện trường của một
+điện tích điểm. Biết rằng cường độ điện trường tại A là EA=400¿;
+tại B là 
+ 
+EB=100¿. Cườ
+ đ
+rường tại trung điể
+ng ộ điện t
+m của AB là:
+ 
+ 
+A
+150 V/m 
+177,8 V/m
+C
+ 
+ 
+ 
+B
+ 250 V/m
+D
+189,8 V/m
+ 
+Câu 36
+Một electron ay từ điểm A đến điểm B trong điện trường có điện
+b
+thế V A=150(V )
+ 
+;V B=50(V). Công của lực điện trường để di chuyển
+(e) có giá trị bằng bao nhiêu?
+ 
+ 
+ 
+A
+8,1.10-17 J 
+C
+1,6.10 J
+-17
+ 
+ 
+B
+-8,1.10-17 J 
+D
+-1,6.10-17 J
+Câu 37
+Hai
+ện tích điểm đặt trong chân không
+ đi
+ cách nhau 4 cm đẩy nhau
+một lực F=10 N. Để lực đẩy giữa chúng là 2,5 N th
+ách
+ì khoảng c
+giữa chúng là: 
+ 
+ 
+A
+1 cm
+8 cm
+C
+ 
+ 
+ 
+B
+4 cm
+D
+10 cm
+24 
+ 

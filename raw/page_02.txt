@@ -1,0 +1,91 @@
+ 
+B
+nR 
+D.  4
+nR 
+
+ 
+Câu 6 
+g của vật chuyển động 
+ó tính chất nào? 
+Động lượn
+thẳng đều c
+A
+Không đổi 
+ 
+B
+Biến đổi phương, độ lớn không đổi 
+ 
+C
+Không biến đổi phương, độ lớn biến đổi 
+ 
+D
+Biến đổi phương và độ lớn 
+Câu 7 Xét các chuyển động sau đây, ở trường hợp nào, vật chuyển động không chịu
+tác dụng của một hợp lực (hoặc một lực)? 
+ 
+A
+Thẳng đều 
+C.  Thẳng nhanh dần đều 
+ 
+ 
+B
+Tròn đều 
+D.  Thẳng chậm dần đều 
+ 
+ 8 
+Một vật có khối lượng m treo trong thang máy bằng một dây nhẹ không 
+Câu
+dãn vào trần thang máy. Trong điều kiện đó vật chịu tác dụng của: 
+ -
+Lực căng dây  
+𝑇
+ -
+Trọng lực 
+ 
+𝑃 = 𝑚𝑔
+Xét các quan hệ sau giữa độ lớn các lực. Khi thang máy đi lên nhanh dần
+đều ta có kết luận nào? 
+ 
+ 
+A
+T = mg C T < mg 
+ 
+B
+T > mg D T = 0 
+ 
+Câu 9 
+Một vật có khối lượng m treo trong thang máy bằng một dây nhẹ không 
+dãn vào trần thang máy. Trong điều kiện đó vật chịu tác dụng của: 
+ -
+Lực căng dây  
+𝑇
+ -
+Trọng lực 
+ 
+𝑃 = 𝑚𝑔
+Xét các quan hệ sau giữa độ lớn các lực. Khi thang máy đi xuống chậm
+dần đều ta có kết luận nào? 
+ 
+ 
+A
+T = mg C T < mg 
+ 
+B
+T > mg D T = 0 
+Câu 10 Vật trượt
+ẳng nghiêng góc , tiếp giáp với
+ không vận tốc đầu xuống mặt ph
+𝛼
+mặt phẳng ngang. Giả sử chỗ tiếp giáp của hai mặt phẳng, vận tốc chỉ đổi
+phương mà không ảnh hưởng về độ lớn. Xét các trạng thái chuyển động
+sau. Nếu mặt nghiêng có ma sát; mặt phẳng ngang trơn nhẵn thì chuyển
+động của vật có trạng thái nào?  
+A Đều trên mặt phẳng nghiêng; chậm dần trên mặt phẳng ngang 
+B Nhanh dần đều trên mặt phẳng nghiêng; đều trên mặt phẳng ngang 
+ 
+C
+Nhanh dần đều trên mặt phẳng nghiêng; chậm dần đều trên mặt
+phẳng ngang 
+2 
+ 

@@ -1,0 +1,78 @@
+Câu 37 Hai vật có khối lượng m = 2 kg;
+1
+ 
+ 
+ 
+m2 = 3 kg được nối với nhau
+bằng một sợi dây và được đặt
+trên mặt bàn nằm ngang. Dùng
+một sợi dây khác vắt qua một
+ròng rọc, 
+một đầu dây buộc vào m và đầu kia buộc vào một vật thứ ba có khối
+2
+lượng m . Hệ vật chuyển động với gia tốc a = 2 m/s . Coi ma sát không
+3
+2
+đáng kể, bỏ qua khối lượng của dây và ròng rọc, lấy g = 10 m/s . Vật m
+2
+3
+có khối lượng bằng bao nhiêu? 
+ 
+ 
+A
+0,25 kg C 2,25 kg 
+ 
+B
+1,25 kg D 3,25 kg 
+Câu 38. Xe chở đầy cát có khối lượng M = 20 kg chuyển động không ma sát với vận
+tốc v = 3,3 m/s trên mặt đường nằm ngang. Một quả cầu có khối lượng m
+1
+= 2 kg bay theo chiều ngược lại với vận tốc nằm ngang v = 11 m/s. Sau
+2
+khi gặp xe quả cầu ngập vào trong cát. Hỏi vận tốc sau của xe bằng bao
+nhiêu? 
+ 
+ 
+A
+1 m/s 
+C 3 m/s 
+ 
+B
+2 m/s 
+D 4 m/s 
+Câu 39. Thanh kim loại đồng chất khối lượng m = 2,4 kg 
+quay quanh trục đi qua trung điểm của thanh,
+chiều dài thanh là 2 m. Moment quán tính của
+thanh là bao nhiêu? 
+ 
+ 
+ 
+A
+0,2 kg.m 
+C 0,6 kg.m 
+2
+2
+ 
+ 
+B
+0,4 kg.m 
+2
+D 0,8 kg.m 
+2
+Câu 40. Đĩa tròn đồng chất có khối lượng m = 4 kg bán kính R = 50 cm quay xung 
+ 
+quanh trục đi qua tâm của đĩa. Moment quán tính của đĩa là bao nhiêu ? 
+ 
+ 
+A
+0,3 kg.m 
+C 0,7 k
+2
+g.m2 
+B
+0,5 kg.m2 
+D 0,9 kg.m2 
+9 
+ 
+ 
+∆0 

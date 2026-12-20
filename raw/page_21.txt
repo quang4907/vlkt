@@ -1,0 +1,149 @@
+đặt một điện tích thử tại điểm M trên đoạn AB, cách A bao nhiêu để
+nó đứng yên? 
+ 
+ 
+ 
+A
+7,5cm
+C
+20cm
+ 
+ 
+B
+10cm
+D
+22,5cm
+ 
+Câu 17
+Hai điện tích điểm q = 3 C và q = 12 C đặt các nhau một khoảng
+1
+
+2
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+30cm trong không khí thì tương tác nhau một lực bao nhiêu
+Newton? 
+ 
+ 
+ 
+A
+0,36N
+C
+0,036N
+ 
+ 
+B
+3,6N
+D
+36N
+ 
+Câu 18
+Hai quả cầu kim loại nhỏ, giống hệt nhau, tích điện q = 2 C; q = –
+1
+
+2
+4C, đặt cách nhau một khoảng r trong không khí thì hút nhau một
+lực F =16N. Nếu cho chúng chạm nhau rồi đưa về vị trí cũ thì
+1
+chúng: 
+ 
+A
+không tương tác với nhau nữa.
+ 
+B
+hút nhau một lực F = 2N.
+2
+C
+đẩy nhau một lực F = 2N.
+2
+ 
+D
+tương tác với nhau một lực F 
+ 2N.
+2 
+ 
+Câu 19
+Trong chân không 2 điện tích điểm cách nhau 10cm thì hút nhau
+một lực 10
+N. Nếu đem chúng đến vị trí mới cách nhau 2cm thì lực
+– 6 
+tương tác giữa chúng sẽ là:
+ 
+ 
+A
+2,5.10 – 5 N
+C
+8.10 
+N
+– 6 
+ 
+ 
+ 
+B
+5.10 
+N
+D
+4.10 N
+– 6 
+– 8
+ 
+Có 2 điện tích điểm q
+ bằng nhau nhưng trái dấu, đặt trên đường
+Câu 20
+1, q2
+thẳng xy như hình vẽ. Đặt thêm điện tích điểm Q < 0 trên đường
+thẳng xy thì lực tác dụng lên Q:
+A
+có chiều về phía x, nếu Q đặt trên đoạn x – q .
+1
+ 
+B
+có chiều về phía y, nếu Q đặt trên đoạn q – y.
+2
+ 
+C
+có chiều về phía q , nếu Q đặt trên đoạn q – q .
+1
+1
+2
+ 
+D
+có giá trị bằng không, nếu Q đặt tại trung điểm của đoạn q1 – q2.
+ 
+Trong hệ SI, đơn vị đo thông lượng điện cảm  
+Câu 21
+ΦD là:
+ 
+ 
+ 
+A
+vôn trên mét (V/m)
+C
+coulomb trên mét vuông (C/m2)
+ 
+ 
+B
+vôn mét (Vm)
+coulomb (C)
+D
+ 
+Câu 22
+Hai điện tích Q = 8 C và Q = -5 C đặt trong không khí và nằm
+1
+
+2
+
+ngoài mặt kín (S). Thông lượng điện trường  ΦE do hai điện tích trên
+gởi qua mặt (S) có giá trị nào sau đây?
+21 
+ 

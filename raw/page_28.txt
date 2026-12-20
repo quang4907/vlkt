@@ -1,0 +1,154 @@
+B
+ 
+   
+ 
+d Φm=B.dS .
+α
+sin
+D. Φm=0
+ 
+Câu 12
+Xét một mặt kín (S) bất kì, nằm trong không gian có từ trường. Phát
+biểu nào sau đây là đúng?
+A
+Nếu có một đường cảm ứng từ chui vào (S) thì nó sẽ chui ra khỏi (S).
+B
+Nếu trong mặt kín có nam châm thì đường cảm ứng từ chui ra khỏi (S) sẽ
+đi ra xa mà không chui vào (S) .
+ 
+C
+Từ thông gởi qua (S) sẽ khác không nếu trong mặt kín có nam châm.
+D
+Từ thông gởi qua mặt kín bất kì bằng tổng các dòng điện xuyên qua mặt 
+kín đó.
+ 
+Câu 13
+Có 3 dây dẫn thẳng song song, vuông góc với mặt ph
+vẽ, có
+ẳng hình 
+dòng điện I
+ chạy qua như hình. Dòng I và 
+ chặt. Dòng
+1, I2, I3
+1
+I2 được giữ
+I3 sẽ chuyển động:
+ 
+A
+lên trên.
+C. sang phải.
+ 
+ 
+B
+xuống dưới.
+ sang trái.
+D.
+Câu 14
+Giải: Hai dòng điện thẳng song song cùng chiều hút nhau, hai dòng
+điện thẳng song song ngược chiều đẩy nhau. 
+Biểu thức nào sau đây diễn đạt định lý O – G đối với từ trường?
+A ∮
+(S)
+B
+→
+ 
+d S
+→
+=0
+C.  ∮
+(S)
+B
+→
+ 
+d S
+→
+=∑
+i
+qi
+B ∮
+(S)
+E
+→
+ 
+d S
+→
+=0
+D.    ∮
+(C)
+H
+→
+ 
+d l
+→
+=∑
+k
+I k
+ 
+Câu 15
+Có ba dòng điện xuyên qua diện tích giới hạn chu tuyến (C) như hình.
+Chọn chiều tính lưu thông là chiều mũi tên trên hình. Biểu thức nào sau
+đây diễn tả đúng định lý Ampère về lưu thông của vectơ cường độ từ
+trường?
+A
+∮
+(C)
+H
+→
+ 
+d l
+→
+ = I + I + I
+1
+2
+3
+C.   ∮
+(C)
+H
+→
+ 
+d l
+→
+ = – I + I – I
+1
+2
+3
+B ∮
+(C)
+H
+→
+ 
+d l
+→
+ = I – I + I
+1
+2
+3
+D.   ∮
+(C)
+H
+→
+ 
+d l
+→
+ = I + I – I
+1
+2
+3
+ 
+Câu 16
+Trong 3 vectơ: vận tốc hạt mang điện v
+→ , cảm ứng từ B
+→ và lực Lorentz F
+→
+thì: (lực Lorentz là lực do từ trường tác dụng lên điện điện tích chuyển
+động trong nó).
+28 
+ 
++
+I1
+I2
+I1
+I2
+I3
+(C
+)

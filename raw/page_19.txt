@@ -1,0 +1,130 @@
+A
+E= σ
+ε0
+C
+E= σ
+2ε 0
+B
+E=2σ
+ε0
+D
+E=
+σ
+  
+2aε 0
+ 
+Câu 7
+Một vật dẫn tích điện thì đ
+: 
+iện tích của vật dẫn đó sẽ phân bố
+ 
+A
+đều trong toàn thể tích vật dẫn.
+ 
+B
+đều trên bề mặt vật dẫn.
+ 
+C
+chỉ bên trong lòng vật dẫn.
+D
+chỉ trên bề mặt vật dẫn, phụ thuộc hình dáng bề mặt.
+ 
+Một quả cầu đặc mang điện, phát biểu nào sau đây là 
+Câu 8
+sai?
+ 
+A
+Điện tích chỉ tập trung trên bề mặt ngoài quả cầu
+ 
+B
+Điện tích phân bố đều trên bề mặt ngoài quả cầu
+C
+Cường độ điện trường ở bên trong quả cầu khác không
+ 
+D
+Điện thế bên trong quả cầu khác không
+ 
+Câu 9
+Một điện tích điểm dương q, khối lượng m, lúc đầu đứng yên. Sau
+đó được thả nhẹ vào điện trường đều có vector cường độ điện
+trường E
+→hướng dọc theo chiều dương của trục Ox (bỏ qua trọng lực
+và sức cản). Chuyển động của q có tính chất nào sau đây?
+A
+Thẳng nhanh dần đều theo chiều dương của trục Ox với gia tốc a=qE
+m
+.
+B
+Thẳng nhanh dần đều theo chiều âm của trục Ox với gia tốc a=qE
+m .
+ 
+C
+Thẳng đều theo chiều dương của trục Ox.
+ 
+D
+Thẳng đều theo chiều âm của trục Ox.
+ 
+Một vòng dây tròn, bán kính R tích điện đều với điện tích tổng cộng
+Câu 10
+là Q, đặt trong không khí. Cường độ điện trường tại điểm M trên
+òng dây, cách tâm vòng dây một đoạn R, đư
+tính theo biểu
+trục v
+ợc 
+ào sau đây? (k = 9.10 Nm
+thức n
+9
+2/C2)
+A
+E=k∨Q∨¿
+R
+2 ¿
+C
+E=k∨Q∨
+¿
+2√
+ 
+2.R
+2 ¿
+B
+E=k∨Q∨
+¿
+√
+ 
+2.R
+2 ¿
+ 
+D
+E = 0
+ 
+g dây tròn, bán kính R tích điện đều với điện t
+Câu 11
+Một vòn
+ích tổng cộng
+là Q, đặt trong không khí. Cường độ điện trường tại tâm vòng dây
+được tính theo biểu thức nào sau đây? (k = 9.10 Nm
+9
+2/C )
+2
+A
+E=k∨Q∨¿
+R
+2 ¿
+C
+E=k∨Q∨
+¿
+2√
+ 
+2.R
+2 ¿
+B
+E=k∨Q∨
+¿
+√
+ 
+2.R
+2 ¿
+D
+E = 0
+19 
+ 

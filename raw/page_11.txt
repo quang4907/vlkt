@@ -1,0 +1,152 @@
+ 
+Câu 1
+Tính chất nào sau đây 
+ phải là chuyển động của phân tử vật chất ở
+không
+thể khí?
+ 
+A
+Chuyển động hỗn loạn.
+ 
+B
+Chuyển động hỗn loạn và không ngừng.
+ 
+C
+Chuyển động không ngừng.
+D
+Chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định
+ 
+Câu 2
+Nhận xét nào sau đây 
+ với khí lí tưởng
+không phù hợp
+?
+ 
+A
+Thể tích các phân tử có thể bỏ qua.
+ 
+B
+Các phân tử chỉ tương tác với nhau khi va chạm.
+ 
+C
+Các phân tử chuyển động càng nhanh khi nhiệt độ càng cao.
+D
+Khối lượng các phân tử có thể bỏ qua.
+ 
+Câu 3
+Quá trình biến đổi trạng thái trong đó nhiệt độ được giữ không đổi gọi
+là quá trình
+ 
+ 
+A
+đẳng nhiệt
+C
+đẳng áp
+ 
+ 
+ 
+B
+đẳng tích
+D
+đoạn nhiệt
+ 
+Câu 4
+Một lượng khí xác định, được xác định bởi bộ ba thông số gồm
+ 
+ 
+ 
+A
+áp suất, thể tích, khối lượng
+C
+thể tích, khối lượng, nhiệt độ
+ 
+ 
+B
+áp suất, nhiệt độ, thể tích
+D
+áp suất, nhiệt độ, khối lượng
+ 
+Câu 5
+Độ biến thiên nội năng của n mol khí lí tưởng đơn nguyên tử (phân tử
+chỉ có một nguyên tử duy nhất. VD: các khí trơ He, Ne, Ar)  từ trạng thái
+(1) sang trạng thái (2) được tính bởi công thức nào sau đây?
+ 
+ 
+A
+
+U = 5.n.R.
+U = n.R.T/2
+C
+
+T/2
+ 
+ 
+B
+
+U = 3.n.R.T/2
+D
+U = n.R.T.i/2
+âu 6
+C
+Trong quá trì
+ với  là hệ số Poisso
+nh biến đổi đoạn nhiệt
+
+n, công thức
+nào sau đây là sai?
+ 
+ 
+ 
+A
+P.V = const
+T
+ =
+C
+.p-1
+ const
+ 
+ 
+B
+T.V-1 = const
+D
+T.V = const
+ 
+Câu 7
+Khi làm nóng một lượng khí có thể tích không đổi thì
+ 
+A
+áp suất khí không đổi
+ 
+B
+số phân tử trong đơn vị thể tích tăng tỉ lệ với nhiệt độ
+C
+số phân tử trong đơn vị thể tích không đổi
+ 
+D
+số phân tử trong đơn vị thể tích giảm  tỉ lệ nghịch với nhiệt độ
+ 
+Câu 8
+Hệ thức nào sau đây phù hợp với định luật Bôilơ - Mariốt?
+ 
+A
+p1V
+V
+1 = p2
+2
+C
+p1/p2 = V1/V2
+ 
+ 
+B
+p1/V
+/V
+1 = p2
+2
+D
+p ~ V
+ 
+ 
+Câu 9
+Trong hệ toạ độ (p,T) đường biểu diễn nào sau đây là đường đẳng
+11 
+ 

@@ -1,0 +1,982 @@
+{
+  "pdf_file": "BÀI TẬP MÔN VẬT LÝ KỸ THUẬT HỆ VHVL CHƯƠNG 1_ CƠ HỌC - Giải Đáp Câu Hỏi - Studocu.pdf",
+  "total_pages": 43,
+  "pages": [
+    {
+      "page": 1,
+      "text_chars": 1445,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 3,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [
+        "CHƯƠNG 1: CƠ HỌC"
+      ],
+      "estimated_questions": 5,
+      "question_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=3,repl=0)"
+      ],
+      "preview": "BÀI TẬP MÔN VẬT LÝ KỸ THUẬT HỆ VHVL | CHƯƠNG 1: CƠ HỌC | Câu 1"
+    },
+    {
+      "page": 2,
+      "text_chars": 1616,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 8,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=8,repl=0)"
+      ],
+      "preview": "B | nR | D.  4"
+    },
+    {
+      "page": 3,
+      "text_chars": 1324,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 2,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=2,repl=0)"
+      ],
+      "preview": "D | Đều trên mặt phẳng nghiêng; nhanh dần đều trên mặt phẳng ngang | Câu 11"
+    },
+    {
+      "page": 4,
+      "text_chars": 1207,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 4,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=4,repl=0)"
+      ],
+      "preview": "A | Trọng lực | B"
+    },
+    {
+      "page": 5,
+      "text_chars": 1053,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 5,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=5,repl=0)"
+      ],
+      "preview": "Khi vật chạm đất y = 0 | Tầm xa: L = | Câu 22"
+    },
+    {
+      "page": 6,
+      "text_chars": 1249,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 2,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=2,repl=0)"
+      ],
+      "preview": "B | 0,27 m/s | D 0,47 m/s"
+    },
+    {
+      "page": 7,
+      "text_chars": 1169,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 2,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=2,repl=0)"
+      ],
+      "preview": "Câu 30. Một đ | quanh trục qua tâm O, với vận tốc quay 300 v | ĩa quay đều"
+    },
+    {
+      "page": 8,
+      "text_chars": 514,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 2,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 2,
+      "question_labels": [
+        "35",
+        "36"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=2,repl=0)"
+      ],
+      "preview": "0√𝑔 | Câu 35 Tại cùng một thời điểm một vật được thả rơi tự do và một vật khác được | ném ngang với vận tốc  tại một độ cao h. Bỏ qua lực cản không khí."
+    },
+    {
+      "page": 9,
+      "text_chars": 1268,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "Câu 37 Hai vật có khối lượng m = 2 kg; | 1 | m2 = 3 kg được nối với nhau"
+    },
+    {
+      "page": 10,
+      "text_chars": 491,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 1,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 1,
+      "question_labels": [
+        "41"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=1,repl=0)"
+      ],
+      "preview": "Câu 41 | Xem trái đất là quả cầu đặc có bán kính R = 6400 km, có khối lượng riêng | trung bình"
+    },
+    {
+      "page": 11,
+      "text_chars": 1803,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 14,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 8,
+      "question_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=14,repl=0)"
+      ],
+      "preview": "Câu 1 | Tính chất nào sau đây | phải là chuyển động của phân tử vật chất ở"
+    },
+    {
+      "page": 12,
+      "text_chars": 1273,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 3,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=3,repl=0)"
+      ],
+      "preview": "tích? | A | Đường hypebol"
+    },
+    {
+      "page": 13,
+      "text_chars": 668,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 3,
+      "question_labels": [
+        "16",
+        "17",
+        "18"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "là: | A | 40 kPa"
+    },
+    {
+      "page": 14,
+      "text_chars": 1488,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "tích của lượng khí này là | A | V2 = 7 lít"
+    },
+    {
+      "page": 15,
+      "text_chars": 1417,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "B | 2,384 lít | D"
+    },
+    {
+      "page": 16,
+      "text_chars": 1563,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 7,
+      "question_labels": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "Nếu áp suất tăng gấp đôi thì nhiệt độ của khối khí là : | A | 300 K"
+    },
+    {
+      "page": 17,
+      "text_chars": 685,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 3,
+      "question_labels": [
+        "37",
+        "38",
+        "39"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "B | 27,35 g | 2,735 kg"
+    },
+    {
+      "page": 18,
+      "text_chars": 1682,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 2,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [
+        "CHƯƠNG 3"
+      ],
+      "estimated_questions": 6,
+      "question_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=2,repl=0)"
+      ],
+      "preview": "BÀI TẬP TRẮC NGHIỆM CHƯƠNG 3 | Câu 1 | Hai vật tích điện +16C và –5C trao đổi điện tích với nhau. Điện tích"
+    },
+    {
+      "page": 19,
+      "text_chars": 1625,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "A | E= σ | ε0"
+    },
+    {
+      "page": 20,
+      "text_chars": 1177,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 3,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=3,repl=0)"
+      ],
+      "preview": "Câu 12 | Trong chân không tại, 6 đỉnh của lục giác đều cạnh a, người ta đặt 6 | điện tích điểm cùng độ lớn q, gồm 3 điện tích âm và 3 điện tích"
+    },
+    {
+      "page": 21,
+      "text_chars": 1686,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 7,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=7,repl=0)"
+      ],
+      "preview": "đặt một điện tích thử tại điểm M trên đoạn AB, cách A bao nhiêu để | nó đứng yên? | A"
+    },
+    {
+      "page": 22,
+      "text_chars": 1637,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 4,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=4,repl=0)"
+      ],
+      "preview": "A | 3.10 – 6 (Vm) | C"
+    },
+    {
+      "page": 23,
+      "text_chars": 1122,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 4,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=4,repl=0)"
+      ],
+      "preview": "trường do hai điện tích này gây ra tại điểm M, biết MA = 8cm, MB | = 6cm. | A"
+    },
+    {
+      "page": 24,
+      "text_chars": 1296,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 1,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "33",
+        "34",
+        "35",
+        "36",
+        "37"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=1,repl=0)"
+      ],
+      "preview": "A | AMN = q(VM – VN) = WM – | WN"
+    },
+    {
+      "page": 25,
+      "text_chars": 1186,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "Câu 38 | Điện trường giữa hai bản tụ của một tụ điện phẳng là E. Nếu kéo cho | khoảng cách giữa hai bản tụ tăng lên gấp đôi thì cường độ điện"
+    },
+    {
+      "page": 26,
+      "text_chars": 1799,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [
+        "CHƯƠNG 4: TỪ TRƯỜNG-CẢM ỨNG ĐIỆN TỪ-SÓNG ĐIỆN TỪ"
+      ],
+      "estimated_questions": 6,
+      "question_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "CHƯƠNG 4: TỪ TRƯỜNG-CẢM ỨNG ĐIỆN TỪ-SÓNG ĐIỆN TỪ | Câu 1 | Khi một electron bay vào vùng từ trường theo quỹ đạo song song với các"
+    },
+    {
+      "page": 27,
+      "text_chars": 1413,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 1,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=1,repl=0)"
+      ],
+      "preview": "D | Điểm đặt: tại điểm khảo sát M. | Câu 7"
+    },
+    {
+      "page": 28,
+      "text_chars": 1584,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "B | d Φm=B.dS . | α"
+    },
+    {
+      "page": 29,
+      "text_chars": 1689,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 4,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=4,repl=0)"
+      ],
+      "preview": "A | F | → và v"
+    },
+    {
+      "page": 30,
+      "text_chars": 1854,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 6,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=6,repl=0)"
+      ],
+      "preview": "A | B = 0 T | C.    B = 1,4.10"
+    },
+    {
+      "page": 31,
+      "text_chars": 1618,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 6,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=6,repl=0)"
+      ],
+      "preview": "A | (1) là của e và (2) của hạt  | C  .   (2) là của e và (4) của hạt  ."
+    },
+    {
+      "page": 32,
+      "text_chars": 934,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 3,
+      "question_labels": [
+        "34",
+        "35",
+        "36"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "A | 33,1.10 – 5  T | .  4,2.10"
+    },
+    {
+      "page": 33,
+      "text_chars": 1875,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 3,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 7,
+      "question_labels": [
+        "37",
+        "38",
+        "32",
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=3,repl=0)"
+      ],
+      "preview": "Câu 37 | Hạt  có động năng | bay theo hướng vuông góc với đường sức"
+    },
+    {
+      "page": 34,
+      "text_chars": 603,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 2,
+      "question_labels": [
+        "43",
+        "44"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "Câu 43 | Hai dây dẫn song song cách nhau một khoảng d=8 cm, dòng điện chạy | trong hai dây là I=10 A. Dòng điện chạy trong dây dẫn ngược chiều"
+    },
+    {
+      "page": 35,
+      "text_chars": 1455,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [
+        "CHƯƠNG 5: THUYẾT TƯƠNG ĐỐI HẸP"
+      ],
+      "estimated_questions": 6,
+      "question_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "CHƯƠNG 5: THUYẾT TƯƠNG ĐỐI HẸP | Câu 1 | Theo lý thuyết tương đối của Einstein, phát biểu nào sau"
+    },
+    {
+      "page": 36,
+      "text_chars": 1100,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 3,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=3,repl=0)"
+      ],
+      "preview": "C | Gồm năng lượng nghỉ và động năng | D"
+    },
+    {
+      "page": 37,
+      "text_chars": 1696,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 5,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=5,repl=0)"
+      ],
+      "preview": "1,70m. Hỏi độ dài của sào đo được trong hệ quy chiếu S? | A | 1,12 m"
+    },
+    {
+      "page": 38,
+      "text_chars": 822,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 0,
+      "repl_chars": 0,
+      "math_error_suspect": false,
+      "chapters_found": [],
+      "estimated_questions": 3,
+      "question_labels": [
+        "18",
+        "19",
+        "20"
+      ],
+      "needs_render_reason": [
+        "has_images(1)"
+      ],
+      "preview": "B | 0,6c | D.   0,8c"
+    },
+    {
+      "page": 39,
+      "text_chars": 1590,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 17,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [
+        "CHƯƠNG 6: QUANG LƯỢNG TỬ"
+      ],
+      "estimated_questions": 5,
+      "question_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=17,repl=0)"
+      ],
+      "preview": "CHƯƠNG 6: QUANG LƯỢNG TỬ | Câu 1 | Theo thuyết photon ánh sáng, phát biểu nào dưới đây là"
+    },
+    {
+      "page": 40,
+      "text_chars": 1694,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 2,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 6,
+      "question_labels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=2,repl=0)"
+      ],
+      "preview": "Câu 6 | Phát biểu nào sau đây khi nói về hiện tượng quang điện là đúng ? | A"
+    },
+    {
+      "page": 41,
+      "text_chars": 1193,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 11,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 5,
+      "question_labels": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=11,repl=0)"
+      ],
+      "preview": "B | 0,97 m | D.   1,17 m"
+    },
+    {
+      "page": 42,
+      "text_chars": 1415,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 14,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 4,
+      "question_labels": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=14,repl=0)"
+      ],
+      "preview": "Câu 17 | Giới hạn quang điện của kim loại dùng làm Catot là | 0,66m. Tính vận tốc cực đại của e quang điện khi bứt ra"
+    },
+    {
+      "page": 43,
+      "text_chars": 553,
+      "image_count": 1,
+      "drawing_count": 0,
+      "pua_chars": 23,
+      "repl_chars": 0,
+      "math_error_suspect": true,
+      "chapters_found": [],
+      "estimated_questions": 2,
+      "question_labels": [
+        "21",
+        "22"
+      ],
+      "needs_render_reason": [
+        "has_images(1)",
+        "math_encoding(pua=23,repl=0)"
+      ],
+      "preview": "Câu 21 | Công thoát electron của kim loại làm catôt của một tế bào | g điện là 4,5eV. Chiếu vào catôt lần lư"
+    }
+  ]
+}

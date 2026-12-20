@@ -1,0 +1,119 @@
+ 
+D
+Điểm đặt: tại điểm khảo sát M.
+ 
+Câu 7
+Công thức nào sau đây tính cường độ từ trường do dòng điện I thẳng dài
+vô hạn gây ra tại điểm M cách dòng điện I một khoảng R?
+A
+H= I
+2 R
+C.  H = nI
+B
+H=
+I
+2πR
+D.  
+ 
+H= μ μ0I
+2πR
+ 
+Câu 8
+Công thức nào sau đây tính cường độ từ trường do dòng điện I chạy
+trong vòng dây tròn bán kính R gây ra tại tâm O của vòng dây?
+A
+H= I
+2 R
+C. 
+ 
+H= μ μ0I
+2πR
+B
+H=
+I
+2πR
+D. 
+ 
+H= μ μ0I
+2R
+ 
+Câu 9
+Dòng điện I chạy trên đoạn dây dẫn thẳng AB như Hình vẽ. Công thức
+nào sau đây tính cường độ từ trường do dòng điện này gây ra tại điểm
+M?
+A
+H=
+I
+  
+ 
+ 
+4π h (cos θ1−cosθ2)
+C. 
+ 
+H= μ μ0I
+  
+ 
+ 
+4 π h (cosθ1−cosθ2)
+B
+H=
+I
+  
+ 
+ 
+2π h (cos θ1−cosθ2)
+D. H=
+I
+  
+ 
+ 
+2π h (cos θ1+cosθ2)
+ 
+Câu 10
+Khi nói về đường cảm ứng từ, phát biểu nào sau đây là SAI?
+A
+Đường cảm ứng từ là đường mà tiếp tuyến với nó tại mỗi điểm trùng với 
+phương của vectơ cảm ứng từ tại điểm đó.
+B
+Tập hợp các đường cảm ứng từ cho ta cảm nhận trực quan về phân bố từ 
+trường trong không gian.
+C
+Độ lớn của vectơ cảm ứng từ tỉ lệ thuận với mật độ đường cảm ứng từ tại
+nơi khảo sát.
+D
+Nơi nào các đường cảm ứng từ đồng dạng vời nhau thì tại đó có từ 
+trường đều.
+ 
+Câu 11
+Gọi n
+→ là pháp vectơ đơn vị của yếu tố diện tích dS, B
+→ là vectơ cảm ứng
+từ tại đó,  là góc giữa 
+
+n
+→ và B
+→. Biểu thức nào sau đây tính từ thông gởi
+qua yếu tố diện tích dS?
+A
+ 
+  
+d Φm=B.dS
+C.  
+d Φ
+B
+m=
+→
+   
+.dS .n
+→
+27 
+ 
+A
+B
+I
+M
+2
+1
+h
+ 
+I3

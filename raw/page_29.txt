@@ -1,0 +1,129 @@
+A
+F
+→ và v
+→ có thể hợp với nhau một góc tuỳ ý.
+B
+v
+→ và B
+→luôn vuông góc với nhau.
+C
+B
+→và F
+→ luôn vuông góc với nhau.
+D
+F
+→, v
+→và  B
+→ đôi một vuông góc nhau.
+ 
+Câu 17
+Một electron bay vào trong từ trường đều, bỏ qua ảnh hưởng của trọng
+lực, chọn phát biểu đúng: 
+ 
+A
+Qũi đạo của electron luôn là đường tròn.
+ 
+B
+Qũi đạo của electron luôn là đường xoắn ốc.
+ 
+C
+Động năng của electron sẽ tăng dần.
+D
+Tốc độ của electron không đổi.
+ 
+Câu 18
+Một electron bay vào từ trường đều B = 10
+ T, theo hướng vuông góc
+ – 5
+với đường sức từ. Nó vạch ra một đường tròn bán kính 91 cm. Tính chu
+kì quay của electron.
+ 
+A
+T = 6,55 
+T = 3,57 s
+s
+C. 
+
+ 
+ 
+B
+T = 7,14 s.
+D. T = 91 s
+
+
+ 
+Câu 19
+Một electron bay vào không gian có từ trường đều có cảm ứng từ B = 10-
+4 T với vận tốc ban đầu v = 3,2.10 m/s vuông góc với véc - tơ cảm ứng 
+o
+6
+từ, khối lượng của electron là 9,1.10 kg. Bán kính quỹ đạo của electron
+-31
+là 
+ 
+ 
+A
+R = 16 cm.
+C.   R = 15 cm.
+ 
+B
+R = 18,2 cm
+D.   R = 17,5 cm.
+ 
+Câu 20
+Một khung dây tròn bán kính 10cm, đặt trong không khí, trên đó quấn
+100 vòng dây mảnh. Cường độ dòng điện qua mỗi vòng dây là 1A. Cảm
+ứng từ tại tâm khung dây là: 
+ 
+A
+B
+B
+= 6,28.10
+ T
+C.   
+ – 4
+ = 5 T
+ 
+B
+B = 500 T
+D.    B = 2.10
+ T
+ – 4
+ 
+Câu 21
+Một đoạn dây dẫn mảnh được uốn thành một cung tròn bán kính R, góc
+ở tâm bằng 60 . Trong dây dẫn có dòng điện cường độ I chạy qua. Độ
+o
+lớn của cảm ứng từ tại tâm của cung tròn là:    
+A
+ 
+B= μμ0I
+6πR
+C.    
+ 
+B= μ μ0I
+ 
+12πR
+B
+ 
+B= μμ0I
+6 R
+D.    
+ 
+B= μμ0I
+ 
+12R
+ 
+Câu 22
+Một sợi dây dẫn mảnh, được gấp thành hình vuông, cạnh a = 4cm, đặt
+trong chân không. Cho dòng điện I = 10A chạy qua sợi dây. Tính cảm
+ứng từ tại tâm hình vuông.
+29 
+ 
+A
+B
+I
+M
+2
+1
+h

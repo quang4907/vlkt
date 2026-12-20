@@ -1,0 +1,93 @@
+ 
+Câu 12
+Trong chân không tại, 6 đỉnh của lục giác đều cạnh a, người ta đặt 6
+điện tích điểm cùng độ lớn q, gồm 3 điện tích âm và 3 điện tích
+dương đặt xen kẽ, (k = 9.10 Nm
+). Cường độ điện trường tại tâm
+9
+2/C2
+O của lục giác đó bằng:
+A
+E=kq
+a
+2
+C
+E=3kq
+a
+2
+B
+E=6 kq
+a
+2
+D
+E = 0
+ 
+Câu 13
+Một sợi dây thẳng dài vô hạn, đặt trong không khí, tích điện đều với
+mật độ điện tích dài . Cường độ điện trường do sợi dây này gây ra
+
+tại điểm M cách dây một đoạn h được tính bởi biểu thức nào sau
+đây? (k = 9.10 Nm
+9
+2/C )
+2
+A
+E=k∨λ∨¿
+h ¿
+C
+E=k∨λ∨¿
+h
+2 ¿
+B
+E=2k∨λ∨¿
+h ¿
+D
+E=k∨λ∨¿
+2h ¿
+ 
+Câu 14
+Một sợi dây thẳng dài vô hạn, đặt trong không khí, tích điện đều với
+mật độ điện tích dài  = - 6.10 C/m. Cường độ điện trường do sợi
+
+– 9
+dây này gây ra tại điểm M cách dây một đoạn h = 20cm là:
+ 
+ 
+A
+270 V/m
+540 V/m
+C
+ 
+ 
+ 
+B
+1350 V/m
+D
+135 V/m
+ 
+Mặt phẳng (P) rộng vô hạn, tích điện đều với mật độ điện mặt
+Câu 15
+=17,7.10
+C/m
+ – 10
+2. Cường độ điện trường do mặt phẳng này gây ra
+tại điểm M trong không khí, cách (P) một khoảng a = 10cm có giá
+trị nào sau đây? 
+ 
+ 
+A
+100 V/m
+C
+1000 V/m
+ 
+ 
+ 
+B
+10 V/m
+D
+200 V/m
+ 
+Câu 16
+Đặt 2 điện tích điểm q và 4q tại A và B cách nhau 30cm. Hỏi phải
+20 
+ 
